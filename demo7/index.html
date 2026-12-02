@@ -19,7 +19,13 @@
 <section id="video" class="video-section" aria-labelledby="video-title">
 <h2 id="video-title" class="visually-hidden">Video ad</h2>
 <figure class="screenshot">
-<iframe class="video-frame" src="https://www.youtube-nocookie.com/embed/lUjCc3emf6k?playsinline=1" title="Scratchup video ad" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>
+<a id="scratchup-video-preview" class="video-preview" href="https://youtu.be/lUjCc3emf6k" aria-label="Play the Scratchup video ad">
+<img src="./scratchup-thumbnail-warm.jpg" alt="" width="1920" height="1080">
+<span class="video-play" aria-hidden="true"></span>
+</a>
+<template id="scratchup-video-player">
+<iframe class="video-frame" src="https://www.youtube-nocookie.com/embed/lUjCc3emf6k?autoplay=1&amp;playsinline=1" title="Scratchup video ad" referrerpolicy="strict-origin-when-cross-origin" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>
+</template>
 <figcaption>Scratchup video ad</figcaption>
 </figure>
 </section>
@@ -43,5 +49,16 @@
 </div></section>
 </main>
 <footer class="footer"><div class="wrap"><p>Chris Antepenko · Software &amp; embedded systems</p><a href="../">Explore the portfolios ↗</a></div></footer>
+<script>
+const videoPreview = document.querySelector('#scratchup-video-preview');
+videoPreview.addEventListener('click', (event) => {
+  if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+
+  event.preventDefault();
+  const player = document.querySelector('#scratchup-video-player').content.firstElementChild.cloneNode(true);
+  videoPreview.replaceWith(player);
+  player.focus();
+});
+</script>
 </body>
 </html>
