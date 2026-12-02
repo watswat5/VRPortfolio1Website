@@ -115,3 +115,18 @@ h1{letter-spacing:-1.7px}
 .team-bio p:last-child{margin-bottom:0}
 @media(max-width:900px) and (min-width:641px){.team-grid{grid-template-columns:1fr;gap:22px}.team-member{display:grid;grid-template-columns:220px minmax(0,1fr)}.team-portrait{align-self:start}.team-bio{padding:24px}}
 @media(max-width:640px){.tracking-section{padding:26px 22px;margin-top:36px}.tracking-section h2{font-size:25px}.tracking-steps,.team-grid{grid-template-columns:1fr}.tracking-steps{gap:26px}.step-number{margin-bottom:12px}.team-section{margin-top:40px}.team-grid{gap:28px}}
+
+/* Demo 7: video ad and build notes. */
+.visually-hidden{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.video-section{scroll-margin-top:28px}
+.video-section .screenshot{margin:0 0 44px}
+.video-frame{display:block;width:100%;aspect-ratio:16/9;border:1px solid var(--navy);background:var(--navy)}
+.video-placeholder{display:grid;place-items:center;place-content:center;gap:18px;color:#bfcfd2;font-size:11px;font-weight:700;letter-spacing:1.6px;text-transform:uppercase}
+.play-mark{width:64px;height:64px;border:2px solid #e9bba7;border-radius:50%;position:relative}
+.play-mark::after{content:"";position:absolute;left:25px;top:19px;border-style:solid;border-width:12px 0 12px 19px;border-color:transparent transparent transparent #e9bba7}
+.build-section{margin-top:56px;padding-top:36px;border-top:1px solid var(--line)}
+.build-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.build-grid article{background:#eeefea;border:1px solid var(--line);padding:24px}
+.build-grid h3{font-size:19px}
+.build-grid p{font-size:14px;color:var(--muted);margin:0}
+@media(max-width:640px){.build-grid{grid-template-columns:1fr}.build-section{margin-top:40px}}

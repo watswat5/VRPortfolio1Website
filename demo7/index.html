@@ -2,8 +2,8 @@
 <html lang="en">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>VR Troopers · Demo 7 | Chris Antepenko</title>
-<meta name="description" content="Meet VR Troopers and explore our mixed-reality fighting game concept: draw your own weapons and armor with improved body tracking.">
+<title>Scratchup · Demo 7 | Chris Antepenko</title>
+<meta name="description" content="Scratchup is a mixed-reality drawing battler for Meta Quest 3 by team VR Troopers: doodle units on a real whiteboard, peel them off, and send them down lanes on a shared table.">
 <link rel="stylesheet" href="../styles.css">
 </head>
 <body>
@@ -11,17 +11,35 @@
 <header class="header"><div class="wrap"><a class="brand" href="../">Chris Antepenko<span>.</span></a><nav aria-label="Main navigation"><a href="../">Work</a><a href="../about.html">About</a></nav></div></header>
 <main id="main" class="wrap project-page troopers-page">
 <section class="project-hero" aria-labelledby="project-title">
-<p class="eyebrow">Demo 07 · Team project · Concept</p>
-<h1 id="project-title">VR Troopers</h1>
-<p class="lead">Draw your gear. Step into the fight. A mixed-reality fighting game where players create their own weapons and armor in real time.</p>
-<div class="project-links"><a class="button-link" href="#team">Meet the team ↓</a><a class="button-link secondary" href="../">Back to all work</a></div>
+<p class="eyebrow">Demo 07 · Team project · Meta Quest 3</p>
+<h1 id="project-title">Scratchup</h1>
+<p class="lead">Doodle it. Peel it. Send it to fight. A mixed-reality drawing battler where the units are whatever you draw on a real whiteboard.</p>
+<div class="project-links"><a class="button-link" href="#video">Watch the ad ↓</a><a class="button-link secondary" href="#team">Meet the team ↓</a><a class="button-link secondary" href="../">Back to all work</a></div>
+</section>
+<section id="video" class="video-section" aria-labelledby="video-title">
+<h2 id="video-title" class="visually-hidden">Video ad</h2>
+<!-- VIDEO AD PLACEHOLDER. When the ad is ready, replace the div below with one of:
+     <video class="video-frame" controls preload="metadata" poster="./ad-poster.jpg"><source src="./ad.mp4" type="video/mp4"></video>
+     <iframe class="video-frame" src="https://www.youtube-nocookie.com/embed/VIDEO_ID" title="Scratchup video ad" allow="fullscreen; picture-in-picture" allowfullscreen loading="lazy"></iframe>
+     and change the caption under it. -->
+<figure class="screenshot">
+<div class="video-frame video-placeholder" role="img" aria-label="Video ad placeholder"><span class="play-mark" aria-hidden="true"></span><span>Video ad · Coming soon</span></div>
+<figcaption>The Scratchup ad will play here.</figcaption>
+</figure>
 </section>
 <div class="project-layout">
-<section aria-labelledby="idea-title"><h2 id="idea-title">The idea</h2><p>Turn the space around you into a creative arena. Players draw and place their own weapons and armor during a fight, shaping their equipment as the action unfolds.</p><p>The goal is to connect that freedom with more accurate body tracking, so the gear players create can follow their movements.</p></section>
-<aside aria-labelledby="overview-title"><h2 id="overview-title">At a glance</h2><ul class="project-details"><li><strong>Experience</strong>Mixed-reality fighting game</li><li><strong>Interaction</strong>Draw and place weapons and armor</li><li><strong>Technical focus</strong>Body tracking through sensor fusion</li><li><strong>Stage</strong>Project concept</li></ul></aside>
+<section aria-labelledby="idea-title"><h2 id="idea-title">The game</h2><p>Two players stand at a real table. Each holds a small whiteboard and a marker. Draw a cat, a tank or a thundercloud, and the headset recognises it. Pinch the drawing and it peels off the board as a paper cutout that you carry to the table and drop on the field.</p><p>The table becomes a map of lanes and checkpoints between two castles. What you drew decides how the unit moves, how tough it is and what it costs. Hold checkpoints to field more units, push a lane to its end, and bring down the other castle.</p><p>The project began as a fighting game with drawn weapons and armor. Early tests pointed somewhere better: the fun was in the drawing coming to life, so the game was rebuilt around that.</p></section>
+<aside aria-labelledby="overview-title"><h2 id="overview-title">At a glance</h2><ul class="project-details"><li><strong>Experience</strong>Mixed-reality drawing battler for two players</li><li><strong>Interaction</strong>Draw on a real whiteboard, pinch to peel, carry and drop</li><li><strong>Platform</strong>Meta Quest 3 · Unity · passthrough and hand tracking</li><li><strong>Multiplayer</strong>Two headsets at one table, plus spectators on a phone or laptop</li><li><strong>Stage</strong>Playable build, in team testing</li></ul></aside>
 </div>
-<section class="tracking-section" aria-labelledby="tracking-title"><p class="eyebrow">The technical goal</p><h2 id="tracking-title">Two viewpoints. Better body tracking.</h2><p class="tracking-intro">Players will usually face each other during a fight. We aim to use that shared view to improve body tracking by combining two sources of information.</p><ol class="tracking-steps"><li><span class="step-number" aria-hidden="true">01</span><h3>Estimate the body</h3><p>Start with the player’s headset-based skeleton estimation.</p></li><li><span class="step-number" aria-hidden="true">02</span><h3>Add the opponent’s view</h3><p>Use the opponent’s camera feed as another perspective on the player’s movements.</p></li><li><span class="step-number" aria-hidden="true">03</span><h3>Place the gear</h3><p>Fuse those inputs to improve tracking for the weapons and armor players draw.</p></li></ol></section>
-<section id="team" class="team-section" aria-labelledby="team-title"><div class="section-head"><h2 id="team-title">Meet VR Troopers</h2><p>Three members · One shared idea</p></div>
+<section class="tracking-section" aria-labelledby="tracking-title"><p class="eyebrow">How a match plays</p><h2 id="tracking-title">Three drawings to start. Then draw to win.</h2><p class="tracking-intro">Before the map appears, each player draws their own castle, their summoner and the minion it sends out. After that, every unit on the field is a fresh drawing.</p><ol class="tracking-steps"><li><span class="step-number" aria-hidden="true">01</span><h3>Draw</h3><p>Sketch anything on the whiteboard. The headset sorts it into a family such as Beast, Bird, Machine or Storm, and sets its speed, weight and mana cost.</p></li><li><span class="step-number" aria-hidden="true">02</span><h3>Peel and place</h3><p>Pinch the drawing off the board and drop it on a checkpoint. On your own it stands guard. On one you don’t own it marches to attack.</p></li><li><span class="step-number" aria-hidden="true">03</span><h3>Hold the lanes</h3><p>Each checkpoint you hold raises your mana. Every family is beaten by another, so pinch an enemy to see its poster and draw the answer.</p></li></ol></section>
+<section class="build-section" aria-labelledby="build-title"><div class="section-head"><h2 id="build-title">How it works</h2><p>Built for school-managed headsets</p></div>
+<div class="build-grid">
+<article><h3>A real board in your hand</h3><p>Printed tags on the whiteboard let the headset track it to the millimetre. The peel sticker sits exactly over the real ink, and the board hides what is behind it.</p></article>
+<article><h3>Recognition on the headset</h3><p>A small sketch-recognition model runs on the Quest itself. Nothing is sent away to be recognised, and a new drawing is ready to peel in about a second.</p></article>
+<article><h3>One table, two headsets</h3><p>Four tags on the table put both players’ fields in the same real place, with no shared room scan. One headset runs the rules and keeps the other in step, and a dropped player has a minute to rejoin.</p></article>
+<article><h3>Watch along</h3><p>Friends can follow a match from a phone or laptop: the player’s own view, or an overhead Eagle View of the whole field.</p></article>
+</div></section>
+<section id="team" class="team-section" aria-labelledby="team-title"><div class="section-head"><h2 id="team-title">Meet VR Troopers</h2><p>Three members · One table</p></div>
 <div class="team-grid">
 <article class="team-member"><img class="team-portrait" src="./chris-antepenko.jpg" alt="Chris Antepenko" width="1000" height="1000" loading="lazy"><div class="team-bio"><h3>Chris Antepenko</h3><p class="member-meta">Computer Science · University of Georgia</p><p>Chris graduates in Fall 2026. His interests span electronics, game development, cybersecurity, artificial intelligence, and cooking. He brings experience in food service, engineering, and consulting, and works with Java, C++, C, C#, Python, and Arduino.</p><p>His projects include the award-winning Ban-Jovi portable synthesizer, a JavaFX CHIP-8 emulator, and published research on microtransactions and gambling in video games. After graduation, he plans to pursue a graduate degree in cybersecurity and privacy.</p></div></article>
 <article class="team-member"><img class="team-portrait" src="./mario.jpg" alt="Mariovan Dominguez" width="1472" height="1549" loading="lazy"><div class="team-bio"><h3>Mariovan Dominguez</h3><p class="member-meta">Computer Science · Fourth year</p><p>Mariovan’s main areas of focus are game development and data science. Outside of his studies, he enjoys spending time outdoors, running, and folding origami.</p></div></article>
